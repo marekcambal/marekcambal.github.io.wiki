@@ -1,3 +1,3 @@
 this is sidebar
 
-[home](home.md)
+[home](home)
